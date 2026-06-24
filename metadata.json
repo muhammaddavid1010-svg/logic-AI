@@ -1,0 +1,6 @@
+{
+  "name": "Logic Studio",
+  "description": "Viral Story Video Content and Script Generator powered by Logic AI, with custom PDF export and Dark Mode comfort controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
